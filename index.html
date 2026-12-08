@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mahilesh S – Full Stack Developer</title>
+<meta name="description" content="Portfolio of Mahilesh S, Full Stack Developer and AI and Data Science undergraduate from Coimbatore.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E💻%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="bar"><div class="wrap">
+  <nav aria-label="Main"><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+  <button id="theme" type="button" aria-label="Switch colour theme">Dark mode</button>
+</div></header>
+
+<div class="hero">
+  <canvas id="net" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <h1 id="name"></h1>
+    <p class="role" id="role"></p>
+    <p class="lede" id="intro"></p>
+    <div class="btns"><a class="btn fill" href="#projects">See my projects</a><a class="btn" href="#contact">Get in touch</a></div>
+    <p class="live">Based in Coimbatore. Local time <b id="clock">–</b> IST.</p>
+  </div>
+</div>
+
+<main class="wrap">
+  <section id="about"><h2>About</h2><p class="about" id="about-text"></p><ul class="facts" id="facts"></ul></section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="filters" id="filters" role="group" aria-label="Filter projects by tool"><p>Filter by tool:</p></div>
+    <p class="count" id="count" aria-live="polite"></p>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section id="skills"><h2>Skills</h2><div class="skills" id="skill-list"></div></section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Looking for an internship or a project partner? Write a message here and it opens in your email app, ready to send.</p>
+    <form id="msg">
+      <label>Your name<input id="n" autocomplete="name" required></label>
+      <label>Message<textarea id="m" required></textarea></label>
+      <div class="row"><button class="btn fill" type="submit">Open in email app</button></div>
+    </form>
+    <a class="mail" id="mail"></a>
+    <div class="row"><button class="btn" id="copy" type="button">Copy email</button><span id="copied" role="status"></span></div>
+    <div class="links" id="links"></div>
+  </section>
+</main>
+<footer><div class="wrap">© 2026 Mahilesh S. Coimbatore, India.</div></footer>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
